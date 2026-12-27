@@ -1,1 +1,1 @@
-Horario de atención: 09:00 a 17:00
+Horario de atención: 08:00 a 16:00
